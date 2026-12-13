@@ -1,0 +1,47 @@
+{
+  "textbook_checks": {
+    "n_per_group_for_d_0.5_at_80pct": 64,
+    "published_value": 64,
+    "n_per_group_for_d_0.8_at_80pct": 26,
+    "published_value_large": 26
+  },
+  "interval_coverage": {
+    "nominal": 0.95,
+    "observed_n30_d0.5": 0.9455,
+    "observed_n10_d0.5": 0.9645,
+    "replicates": 2000
+  },
+  "minimum_detectable_effect": {
+    "5": 2.024,
+    "10": 1.325,
+    "15": 1.06,
+    "20": 0.909,
+    "30": 0.736,
+    "50": 0.566,
+    "80": 0.446,
+    "120": 0.363,
+    "200": 0.281,
+    "400": 0.198
+  },
+  "survival_example": {
+    "n_per_arm": 120,
+    "events_standard": 80,
+    "events_intervention": 60,
+    "censored_fraction_standard": 0.3333,
+    "censored_fraction_intervention": 0.5,
+    "median_standard": 9.097815647675528,
+    "median_intervention": 19.508036236957185,
+    "log_rank": {
+      "statistic": 16.0519,
+      "pvalue": 6.2e-05,
+      "observed_group_a": 80.0,
+      "expected_group_a": 57.03,
+      "observed_group_b": 60.0,
+      "expected_group_b": 82.97
+    }
+  },
+  "wilson_at_zero_successes_of_20": {
+    "point": 0.0,
+    "upper": 0.1611
+  }
+}
